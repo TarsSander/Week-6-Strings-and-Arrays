@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week6StringsAndArrays", "Week6StringsAndArrays\Week6StringsAndArrays.csproj", "{74AF86C0-B406-476D-9495-8F4412B26387}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arrays", "Arrays\Arrays.csproj", "{8769C05A-FBE2-488C-B9FF-A03639898728}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74AF86C0-B406-476D-9495-8F4412B26387}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74AF86C0-B406-476D-9495-8F4412B26387}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74AF86C0-B406-476D-9495-8F4412B26387}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74AF86C0-B406-476D-9495-8F4412B26387}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8769C05A-FBE2-488C-B9FF-A03639898728}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8769C05A-FBE2-488C-B9FF-A03639898728}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8769C05A-FBE2-488C-B9FF-A03639898728}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8769C05A-FBE2-488C-B9FF-A03639898728}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B376B73F-4919-456A-86ED-0C7F9BB81D8E}
+	EndGlobalSection
+EndGlobal
